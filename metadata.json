@@ -1,0 +1,6 @@
+{
+  "name": "Prank Buddy – Made by Usman",
+  "description": "Animated full-screen prank app and complete Android Studio Kotlin source kit with sound playback, loop and mute controls, immersive mode, and APK build instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
